@@ -22,26 +22,54 @@ Lets you bind a collection of [TKPolygone](#). If the collection implements `INo
 
 ## `MapCenter`
 
+Gets/Sets the current center position of the map. If this gets set, the map will move to the new center position without changing the current zoom level. This property is bindable.
+
 ## `SelectedPin`
+
+Gets/Sets the currently selected pin on the map. This property is bindable.
 
 ## `AnimateMapCenterChange`
 
+Gets/Sets if a change of `MapCenter` should be animated. This property is bindable.
+
 ## `MapRegion`
 
-## 'PinSelectedCommand'
+Gets/Sets the currently visible region of the map. When this gets set, the map will move to the new `MapSpan`. This property is bindable.
 
-## 'MapClickedCommand'
+## `PinSelectedCommand`
 
-## 'MapLongPressCommand'
+Bindable.
 
-## 'PinDragEndCommand'
+## `MapClickedCommand`
 
-## 'PinsReadyCommand'
+Bindable.
 
-## 'CalloutClickedCommand'
+## `MapLongPressCommand`
 
-## 'RouteCalculationFinishedCommand'
+Bindable.
 
-## 'RouteCalculationFailedCommand'
+## `PinDragEndCommand`
+
+Bindable.
+
+## `PinsReadyCommand`
+
+Is getting executed when the collection of pins is initially added to the map. Bindable.
+
+## `CalloutClickedCommand`
+
+Is getting executed when the callout of a pin gets tapped. On Android the whole callout is clickable, on iOS there will be a disclosure image visible on the right top.
+
+## `RouteCalculationFinishedCommand`
+
+Bindable.
+
+## `RouteCalculationFailedCommand`
+
+Bindable.
 
 # Functions
+
+## GetSnapshot
+
+Returns a byte array containing the data of an image with the current state of the map in PNG format.
