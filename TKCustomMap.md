@@ -70,6 +70,6 @@ Bindable.
 
 # Functions
 
-## GetSnapshot
+## `GetSnapshot`
 
 Returns a byte array containing the data of an image with the current state of the map in PNG format.
