@@ -2,7 +2,7 @@
 
 ## `CustomPins`
 
-Lets you bind a collection of [TKCustomPin](https://github.com/TorbenK/TK.CustomMap/wiki/TKCustomPin). If the collection implements `INotifyCollectionChanged` adding and removing pins from the collection will automatically update the map. This property is bindable.
+Lets you bind a collection of [TKCustomMapPin](https://github.com/TorbenK/TK.CustomMap/wiki/TKCustomMapPin). If the collection implements `INotifyCollectionChanged` adding and removing pins from the collection will automatically update the map. This property is bindable.
 
 ## `Circles`
 
