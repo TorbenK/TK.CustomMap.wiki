@@ -20,4 +20,28 @@ Lets you bind a collection of [TKPolyline](#). If the collection implements `INo
 
 Lets you bind a collection of [TKPolygone](#). If the collection implements `INotifyCollectionChanged` adding and removing polygons from the collection will automatically update the map. This property is bindable.
 
+## `MapCenter`
+
+## `SelectedPin`
+
+## `AnimateMapCenterChange`
+
+## `MapRegion`
+
+## 'PinSelectedCommand'
+
+## 'MapClickedCommand'
+
+## 'MapLongPressCommand'
+
+## 'PinDragEndCommand'
+
+## 'PinsReadyCommand'
+
+## 'CalloutClickedCommand'
+
+## 'RouteCalculationFinishedCommand'
+
+## 'RouteCalculationFailedCommand'
+
 # Functions
