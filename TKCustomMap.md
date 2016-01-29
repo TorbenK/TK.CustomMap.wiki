@@ -10,15 +10,15 @@ Lets you bind a collection of [TKCircle](https://github.com/TorbenK/TK.CustomMap
 
 ## `Routes`
 
-Lets you bind a collection of [TKRoute](#). If the collection implements `INotifyCollectionChanged` adding and removing routes from the collection will automatically update the map. This property is bindable.
+Lets you bind a collection of [TKRoute](https://github.com/TorbenK/TK.CustomMap/wiki/TKRoute). If the collection implements `INotifyCollectionChanged` adding and removing routes from the collection will automatically update the map. This property is bindable.
 
 ## `Polylines`
 
-Lets you bind a collection of [TKPolyline](#). If the collection implements `INotifyCollectionChanged` adding and removing polylines from the collection will automatically update the map. This property is bindable.
+Lets you bind a collection of [TKPolyline](https://github.com/TorbenK/TK.CustomMap/wiki/TKPolyline). If the collection implements `INotifyCollectionChanged` adding and removing polylines from the collection will automatically update the map. This property is bindable.
 
 ## `Polygons`
 
-Lets you bind a collection of [TKPolygone](#). If the collection implements `INotifyCollectionChanged` adding and removing polygons from the collection will automatically update the map. This property is bindable.
+Lets you bind a collection of [TKPolygon](https://github.com/TorbenK/TK.CustomMap/wiki/TKPolygon). If the collection implements `INotifyCollectionChanged` adding and removing polygons from the collection will automatically update the map. This property is bindable.
 
 ## `MapCenter`
 
