@@ -26,6 +26,10 @@ Gets/Sets the current position of the pin.
 
 Gets/Sets the custom image to display. If the image is `null` the default marker will be used.
 
+## `Anchor`
+
+Gets/Sets the anchor point of the pin when using a custom pin image.
+
 ## `IsDraggable`
 
 Gets/Sets if the pin is draggable. On iOS you will lose the drop-animation if you use custom images.
